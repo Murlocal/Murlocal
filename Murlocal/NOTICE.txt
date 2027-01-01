@@ -1,0 +1,36 @@
+Murlocal - Copyright (C) 2026 Simon
+Free software under the GNU General Public License, version 3 (see LICENSE.txt).
+
+Data.lua is derived from the WoW Forever enchant table of "Pro Enchanters" by Snocean
+(https://github.com/Snocean/ProEnchanters), GPL-3.0. Only ids, slots, skill levels, reagents and
+short stat texts were taken over; the format was changed.
+
+The list of trainer enchants and the enchant-to-formula table in Rules.lua come from "Forever++" by Cameron Weaver:
+
+MIT License
+
+Copyright (c) 2026 Cameron Weaver
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Murlocal is a fan project. It is not made, endorsed or supported by Blizzard Entertainment.
+World of Warcraft and murlocs are trademarks of Blizzard Entertainment, Inc. The mascot, logo and all pictures
+in this addon are original drawings; icons, coins, the greeting sound and the murloc at the stall are shown from the game client
+itself, no Blizzard file is included.
+The idea of booking a service from another player was inspired by the addon Wuber by Anita Lift.

@@ -1,0 +1,38 @@
+## Interface: 16001
+## Title: Murlocal
+## Notes: Your neighborhood super app: order enchants, portals, summons, food and lockpicking from players nearby. Mrglglgl!
+## Notes-deDE: Die App für deine Nachbarschaft: Verzauberungen, Portale, Beschwörungen, Essen und Schlossknacken bei Spielern in deiner Nähe. Mrglglgl!
+## Author: Simon
+## Version: 0.12.1
+## IconTexture: Interface\AddOns\Murlocal\Media\logo
+## AddonCompartmentFunc: Murlocal_Toggle
+## X-License: GPL-3.0
+## SavedVariables: MurlocalDB
+## SavedVariablesPerCharacter: MurlocalCharDB
+## OptionalDeps: Auctionator, TradeSkillMaster, Auc-Advanced, Gnomazon
+
+Locale.lua
+Languages.lua
+Data.lua
+Core.lua
+Meta.lua
+Spec.lua
+Services.lua
+Cooldowns.lua
+Prices.lua
+Shop.lua
+Fun.lua
+Trade.lua
+Collect.lua
+Rules.lua
+Net.lua
+Crowd.lua
+Summon.lua
+Contacts.lua
+Changes.lua
+Themes.lua
+Widgets.lua
+Intro.lua
+Buff.lua
+UI.lua
+Pages.lua

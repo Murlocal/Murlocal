@@ -1,0 +1,29 @@
+name: Publish to CurseForge
+
+# Runs only for a version tag: v0.12.2-beta uploads a beta, v0.12.2 a full release.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Upload
+        env:
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+          CF_PROJECT_ID: ${{ vars.CF_PROJECT_ID }}
+        run: |
+          v="${GITHUB_REF_NAME#v}"
+          case "$v" in *-beta) t=beta; v="${v%-beta}";; *-alpha) t=alpha; v="${v%-alpha}";; *) t=release;; esac
+          python3 tools/publish.py --type "$t" --expect "$v"
+      - name: GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          p=""; case "$GITHUB_REF_NAME" in *-beta|*-alpha) p="--prerelease";; esac
+          gh release create "$GITHUB_REF_NAME" Murlocal-*.zip --title "Murlocal ${GITHUB_REF_NAME#v}" --notes-file notes.md $p
